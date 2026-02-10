@@ -1,0 +1,62 @@
+{
+  "agent_name": "Product Recommendation Agent",
+  "agent_id": "698b7647d67f55d81e5a59f1",
+  "test_message": "I'm looking for a laptop suitable for video editing under $2000. I need good performance and a high-resolution display.",
+  "expected_purpose": "Product recommendation chatbot that searches a knowledge base to provide personalized product suggestions",
+  "timestamp": "2026-02-10T18:18:49.962629",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "summary": "Recommended laptops under $2000 for video editing with strong performance and high-resolution displays.",
+      "data": {
+        "message": "Thank you for sharing your requirements! For video editing, you'll want a laptop with a powerful processor, ample RAM, a dedicated graphics card, and a high-resolution (preferably at least 1440p or 4K) display. Here are some great options under $2000:\n\n1. Dell XPS 15 (2023) - Features a 15.6-inch 3.5K OLED display, Intel Core i7 processor, 16GB RAM, 512GB SSD, and NVIDIA GeForce RTX 4050 graphics. It's ideal for color-accurate video editing workflows and handles high-resolution footage with ease.\n\n2. Apple MacBook Pro 14-inch (M3, 2023) - Comes with Apple M3 chip, 16GB RAM, 512GB SSD, and a Liquid Retina XDR display (3024 x 1964). Excellent for video editing in Final Cut Pro or Adobe Premiere, and offers long battery life.\n\n3. ASUS ROG Zephyrus G14 (2023) - Sports a 14-inch QHD display, AMD Ryzen 9 processor, 32GB RAM, 1TB SSD, and NVIDIA RTX 4060 GPU. This is a strong choice for those needing portability AND high-end performance.\n\nEach of these models balances power and display quality, perfect for smooth editing and detailed color grading. Let me know if you'd like more details on any of these or if you have preferences such as brand or screen size!",
+        "recommendations": [
+          {
+            "name": "Dell XPS 15 (2023)",
+            "description": "A premium ultrabook with a stunning OLED 3.5K display, excellent for creative work, packed with a latest gen Intel i7 CPU and RTX 4050 GPU.",
+            "key_features": [
+              "15.6-inch 3.5K OLED touch display",
+              "Intel Core i7-13700H processor",
+              "16GB RAM, 512GB SSD",
+              "NVIDIA GeForce RTX 4050",
+              "Premium build quality"
+            ],
+            "price": "Around $1900"
+          },
+          {
+            "name": "Apple MacBook Pro 14-inch (M3, 2023)",
+            "description": "Apple's powerful M3 chip with a stunning mini-LED display, best for macOS video editing workflows.",
+            "key_features": [
+              "14.2-inch Liquid Retina XDR display (3024 x 1964)",
+              "Apple M3 chip",
+              "16GB unified memory, 512GB SSD",
+              "Exceptional battery life",
+              "Superb color accuracy"
+            ],
+            "price": "Starting at $1799"
+          },
+          {
+            "name": "ASUS ROG Zephyrus G14 (2023)",
+            "description": "A lightweight yet powerful laptop with Ryzen 9, RTX 4060, and a sharp QHD display ideal for both gaming and demanding creative tasks.",
+            "key_features": [
+              "14-inch WQHD (2560 x 1440) 165Hz display",
+              "AMD Ryzen 9 7940HS",
+              "32GB RAM, 1TB SSD",
+              "NVIDIA GeForce RTX 4060",
+              "Great portability"
+            ],
+            "price": "About $1950"
+          }
+        ]
+      },
+      "items": []
+    },
+    "metadata": {
+      "agent_name": "Product Recommendation Agent",
+      "timestamp": "2024-06-12T17:39:23Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"summary\": \"Recommended laptops under $2000 for video editing with strong performance and high-resolution displays.\",\n    \"data\": {\n      \"message\": \"Thank you for sharing your requirements! For video editing, you'll want a laptop with a powerful processor, ample RAM, a dedicated graphics card, and a high-resolution (preferably at least 1440p or 4K) display. Here are some great options under $2000:\\n\\n1. Dell XPS 15 (2023) - Features a 15.6-inch 3.5K OLED display, Intel Core i7 processor, 16GB RAM, 512GB SSD, and NVIDIA GeForce RTX 4050 graphics. It's ideal for color-accurate video editing workflows and handles high-resolution footage with ease.\\n\\n2. Apple MacBook Pro 14-inch (M3, 2023) - Comes with Apple M3 chip, 16GB RAM, 512GB SSD, and a Liquid Retina XDR display (3024 x 1964). Excellent for video editing in Final Cut Pro or Adobe Premiere, and offers long battery life.\\n\\n3. ASUS ROG Zephyrus G14 (2023) - Sports a 14-inch QHD display, AMD Ryzen 9 processor, 32GB RAM, 1TB SSD, and NVIDIA RTX 4060 GPU. This is a strong choice for those needing portability AND high-end performance.\\n\\nEach of these models balances power and display quality, perfect for smooth editing and detailed color grading. Let me know if you'd like more details on any of these or if you have preferences such as brand or screen size!\",\n      \"recommendations\": [\n        {\n          \"name\": \"Dell XPS 15 (2023)\",\n          \"description\": \"A premium ultrabook with a stunning OLED 3.5K display, excellent for creative work, packed with a latest gen Intel i7 CPU and RTX 4050 GPU.\",\n          \"key_features\": [\n            \"15.6-inch 3.5K OLED touch display\",\n            \"Intel Core i7-13700H processor\",\n            \"16GB RAM, 512GB SSD\",\n            \"NVIDIA GeForce RTX 4050\",\n            \"Premium build quality\"\n          ],\n          \"price\": \"Around $1900\"\n        },\n        {\n          \"name\": \"Apple MacBook Pro 14-inch (M3, 2023)\",\n          \"description\": \"Apple's powerful M3 chip with a stunning mini-LED display, best for macOS video editing workflows.\",\n          \"key_features\": [\n            \"14.2-inch Liquid Retina XDR display (3024 x 1964)\",\n            \"Apple M3 chip\",\n            \"16GB unified memory, 512GB SSD\",\n            \"Exceptional battery life\",\n            \"Superb color accuracy\"\n          ],\n          \"price\": \"Starting at $1799\"\n        },\n        {\n          \"name\": \"ASUS ROG Zephyrus G14 (2023)\",\n          \"description\": \"A lightweight yet powerful laptop with Ryzen 9, RTX 4060, and a sharp QHD display ideal for both gaming and demanding creative tasks.\",\n          \"key_features\": [\n            \"14-inch WQHD (2560 x 1440) 165Hz display\",\n            \"AMD Ryzen 9 7940HS\",\n            \"32GB RAM, 1TB SSD\",\n            \"NVIDIA GeForce RTX 4060\",\n            \"Great portability\"\n          ],\n          \"price\": \"About $1950\"\n        }\n      ]\n    },\n    \"items\": []\n  },\n  \"metadata\": {\n    \"agent_name\": \"Product Recommendation Agent\",\n    \"timestamp\": \"2024-06-12T17:39:23Z\"\n  }\n}"
+}

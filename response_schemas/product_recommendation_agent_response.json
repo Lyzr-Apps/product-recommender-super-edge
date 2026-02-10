@@ -1,0 +1,58 @@
+{
+  "agent_name": "Product Recommendation Agent",
+  "agent_id": "698b7647d67f55d81e5a59f1",
+  "agent_purpose": "Product recommendation chatbot that searches a knowledge base to provide personalized product suggestions",
+  "description": "Returns personalized product recommendations with a summary, conversational message, and structured recommendation objects containing name, description, key features, and price information.",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "summary": "string",
+      "data": {
+        "message": "string",
+        "recommendations": [
+          "any"
+        ]
+      },
+      "items": [
+        "any"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "summary": "Sample welcome and assistance message for a product recommendation conversation.",
+      "data": {
+        "message": "Hello! Welcome to our store. How can I help you today? Are you looking for something specific, or would you like some recommendations based on your needs and preferences?",
+        "recommendations": []
+      },
+      "items": []
+    },
+    "metadata": {
+      "agent_name": "Product Recommendation Agent",
+      "timestamp": "2024-06-13T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-10T18:19:19.336291",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "summary": "Sample welcome and assistance message for a product recommendation conversation.",
+      "data": {
+        "message": "Hello! Welcome to our store. How can I help you today? Are you looking for something specific, or would you like some recommendations based on your needs and preferences?",
+        "recommendations": []
+      },
+      "items": []
+    },
+    "metadata": {
+      "agent_name": "Product Recommendation Agent",
+      "timestamp": "2024-06-13T12:00:00Z"
+    }
+  }
+}
